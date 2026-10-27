@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="BiliScene" extends="Scene">
+  <interface><field id="exitRequested" type="boolean" value="false" /></interface>
+  <script type="text/brightscript" uri="pkg:/components/Strings.brs" />
+  <script type="text/brightscript" uri="pkg:/components/PlayerExtras.brs" />
+  <script type="text/brightscript" uri="pkg:/components/Social.brs" />
+  <script type="text/brightscript" uri="pkg:/components/Input.brs" />
+  <script type="text/brightscript" uri="pkg:/components/DanmakuSettings.brs" />
+  <script type="text/brightscript" uri="pkg:/components/DanmakuScheduler.brs" />
+  <script type="text/brightscript" uri="pkg:/components/Preferences.brs" />
+  <script type="text/brightscript" uri="pkg:/components/PlayerPanel.brs" />
+  <script type="text/brightscript" uri="pkg:/components/PlayerSlider.brs" />
+  <script type="text/brightscript" uri="pkg:/components/PlaybackFeedback.brs" />
+  <script type="text/brightscript" uri="pkg:/components/BiliScene.brs" />
+  <children>
+    <Rectangle id="ground" width="1280" height="720" color="0x101014FF" />
+    <Group id="sidebar" />
+    <Label id="heading" translation="[280,54]" width="930" height="55" />
+    <Label id="status" translation="[282,112]" width="918" height="35" color="0xB7B7C4FF" />
+    <Label id="footer" translation="[66,660]" width="1150" height="36" color="0xB7B7C4FF" />
+    <Video id="video" width="1280" height="720" visible="false" enableUI="false" enableTrickPlay="true" />
+    <Group id="body" />
+    <Group id="playerHud" visible="false">
+      <Rectangle width="1280" height="118" color="0x101014DD" />
+      <Label id="playerTitle" translation="[64,30]" width="1020" height="43" />
+      <Label id="playerAuthor" translation="[64,79]" width="1000" height="30" color="0xB7B7C4FF" />
+      <Label id="playerClock" translation="[1100,34]" width="130" height="35" />
+      <Rectangle width="1280" height="191" translation="[0,529]" color="0x101014ED" />
+      <Label id="playerInfo" translation="[64,540]" width="1152" height="34" />
+      <Rectangle translation="[64,586]" width="1152" height="5" color="0x444450FF" />
+      <Rectangle id="progress" translation="[64,586]" width="0" height="5" color="0xFB7299FF" />
+      <Group id="playerControls" />
+    </Group>
+    <Rectangle id="miniProgress" translation="[0,717]" width="0" height="3" visible="false" color="0xFB7299FF" />
+    <Timer id="rateTimer" duration="0.2" repeat="false" />
+    <Timer id="seekTimer" duration="0.25" repeat="false" />
+    <Timer id="clock" duration="1" repeat="true" />
+    <Timer id="qrTimer" duration="3" repeat="true" />
+    <Timer id="holdTimer" duration="0.08" repeat="true" />
+  </children>
+</component>

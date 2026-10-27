@@ -1,0 +1,11 @@
+{
+  "name": "bili-roku",
+  "version": "0.1.4",
+  "private": true,
+  "scripts": {
+    "check": "bsc --no-project --root-dir app --files 'source/**/*' 'components/**/*' --copy-to-staging=false --create-package=false"
+  },
+  "devDependencies": {
+    "brighterscript": "^0.72.0"
+  }
+}

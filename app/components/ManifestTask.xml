@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="ManifestTask" extends="Task">
+  <interface>
+    <field id="filename" type="string" />
+    <field id="readyUrl" type="string" alwaysNotify="true" />
+    <field id="failed" type="boolean" value="false" alwaysNotify="true" />
+    <field id="shutdown" type="boolean" value="false" />
+  </interface>
+  <script type="text/brightscript" uri="pkg:/components/ManifestTask.brs" />
+</component>
